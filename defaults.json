@@ -1,0 +1,170 @@
+{
+  "template": "lekkerweed-v2",
+  "slug": "lekkerweed-v2",
+  "logoPath": null,
+  "heroImagePath": "assets/hero.png",
+  "heroVideoPath": null,
+  "primaryColor": "170 70% 42%",
+  "fontFamily": "'Space Grotesk', 'Inter', sans-serif",
+  "designSystem": {
+    "colors": {
+      "primary-scale": {
+        "50": "170 60% 96%",
+        "100": "170 55% 88%",
+        "200": "170 50% 76%",
+        "300": "170 55% 60%",
+        "400": "170 65% 50%",
+        "500": "170 70% 42%",
+        "600": "170 75% 34%",
+        "700": "170 80% 26%",
+        "800": "170 85% 20%",
+        "900": "170 90% 14%"
+      },
+      "primary": "170 70% 42%",
+      "secondary": "330 80% 55%",
+      "accent": "48 95% 55%",
+      "background": "45 25% 96%",
+      "surface": "45 15% 92%",
+      "text": "270 20% 15%",
+      "heading": "275 30% 12%",
+      "border": "270 8% 85%",
+      "success": "142 76% 36%",
+      "warning": "38 92% 50%",
+      "error": "0 72% 51%",
+      "info": "199 89% 48%"
+    },
+    "typography": {
+      "fontFamily": "'Space Grotesk', 'Inter', sans-serif",
+      "headingFamily": "'Bangers', 'Impact', sans-serif",
+      "baseSize": "1rem",
+      "scale": 1.25,
+      "headingWeight": "400",
+      "bodyWeight": "400",
+      "lineHeight": "1.6",
+      "headingLineHeight": "1.1",
+      "letterSpacing": {
+        "heading": "0.04em",
+        "body": "-0.01em",
+        "label": "0.08em"
+      }
+    },
+    "shadows": {
+      "sm": "0 1px 2px rgba(0, 0, 0, 0.06)",
+      "md": "0 4px 12px rgba(0, 0, 0, 0.08)",
+      "lg": "0 8px 24px -4px rgba(0, 0, 0, 0.12)",
+      "xl": "0 20px 48px -8px rgba(0, 0, 0, 0.15)",
+      "card": "0 0 0 1px rgba(0, 0, 0, 0.04), 0 4px 16px rgba(45, 20, 80, 0.06)",
+      "glow-primary": "0 0 20px rgba(0, 180, 140, 0.25)",
+      "glow-secondary": "0 0 20px rgba(220, 60, 140, 0.25)"
+    },
+    "gradients": {
+      "primary": "linear-gradient(135deg, hsl(170 70% 42%), hsl(330 80% 55%))",
+      "hero": "linear-gradient(135deg, hsl(275 45% 10%), hsl(330 60% 20%), hsl(170 40% 15%))",
+      "surface": "linear-gradient(180deg, hsl(45 25% 96%), hsl(45 15% 92%))",
+      "dark": "linear-gradient(135deg, hsl(275 45% 10%), hsl(280 40% 15%))",
+      "neon": "linear-gradient(135deg, hsl(170 70% 42%), hsl(48 95% 55%))"
+    },
+    "spacing": {
+      "section": "5rem",
+      "container": "1.5rem",
+      "card": "2rem"
+    },
+    "borderRadius": {
+      "sm": "0.375rem",
+      "md": "0.75rem",
+      "lg": "1rem",
+      "xl": "1.5rem",
+      "2xl": "2rem",
+      "full": "9999px"
+    }
+  },
+  "valueProps": [
+    {
+      "icon": "Leaf",
+      "title": "Quality Bud Only",
+      "description": "Every strain hand-picked and lab-tested."
+    },
+    {
+      "icon": "Users",
+      "title": "Built for the Sesh",
+      "description": "Your session partner from braai to festival."
+    },
+    {
+      "icon": "Zap",
+      "title": "No Pretension",
+      "description": "Real, bold, and lekker. Always."
+    },
+    {
+      "icon": "Star",
+      "title": "Jade Approved",
+      "description": "If it doesn't pass the vibe check, it's not on the menu."
+    }
+  ],
+  "pageContent": {
+    "homeHeroTitle": "Born for the Sesh",
+    "homeHeroSubtitle": "LekkerWeed",
+    "homeHeroDescription": "No pretension. No lab-coat energy. Just quality bud, good people, and the kind of moments you actually remember — or maybe don't. Welcome to the lekker life.",
+    "aboutMission": "LekkerWeed was born from a simple idea: weed should be fun. We're here for the session — the one where the playlist hits right, the smoke curls slow, and everyone's exactly where they want to be. That's the lekker life.",
+    "educationHotspots": [
+      {
+        "id": "spot1",
+        "targetSectionId": "hero",
+        "x": 50,
+        "y": 40,
+        "title": "Pop Art Cannabis",
+        "description": "Where street culture meets premium bud. Bold art, bold strains, bold vibes."
+      },
+      {
+        "id": "spot2",
+        "targetSectionId": "about",
+        "x": 25,
+        "y": 50,
+        "title": "Meet Jade",
+        "description": "Our mascot and spirit guide. She's been rolling since before it was cool."
+      }
+    ]
+  },
+  "navigation": {
+    "links": [
+      { "label": "Products", "href": "/products" },
+      { "label": "The Wire", "href": "/the-wire" },
+      { "label": "About", "href": "/about" },
+      { "label": "FAQ", "href": "/faq" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "cta": { "label": "Shop the Stash", "href": "/products" },
+    "cta2": { "label": "Sign In", "href": "/login" },
+    "showCart": true
+  },
+  "footer": {
+    "tagline": "Roll one. Light up. Live lekker.",
+    "disclaimer": "LekkerWeed operates in compliance with all applicable cannabis regulations. Products are intended for legal use only. Must be 18+ to purchase.",
+    "sections": [
+      {
+        "title": "Company",
+        "links": [
+          { "label": "About Us", "href": "/about" },
+          { "label": "Our Products", "href": "/products" },
+          { "label": "The Wire", "href": "/the-wire" },
+          { "label": "Contact", "href": "/contact" }
+        ]
+      },
+      {
+        "title": "Resources",
+        "links": [
+          { "label": "How It Works", "href": "/how-it-works" },
+          { "label": "FAQ", "href": "/faq" },
+          { "label": "Conditions", "href": "/conditions" }
+        ]
+      },
+      {
+        "title": "Legal",
+        "links": [
+          { "label": "Privacy Policy", "href": "/privacy" },
+          { "label": "Terms of Service", "href": "/terms" },
+          { "label": "Regulatory", "href": "/regulatory" }
+        ]
+      }
+    ]
+  }
+}

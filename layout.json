@@ -1,0 +1,196 @@
+{
+  "version": "1.0.0",
+  "navigation": "NavDark",
+  "sections": [
+    {
+      "type": "HeroFullScreen",
+      "id": "hero",
+      "config": {
+        "textAlign": "center",
+        "heroType": "gradient-image",
+        "ctaText": "Shop the Stash",
+        "secondaryCtaText": "Meet Jade",
+        "secondaryCtaHref": "/about",
+        "animation": "fade-up"
+      }
+    },
+    {
+      "type": "About",
+      "id": "about",
+      "config": {
+        "heading": "Meet Jade",
+        "content": "She's the cool friend who always knows the best strains, throws the best sessions, and never takes life too seriously. Jade is the spirit of every great smoke: bold, colourful, and a little bit wild. She's been rolling since before it was cool — and she's not stopping now.",
+        "imageUrl": "assets/jade-portrait.jpg",
+        "stats": [
+          { "value": "50+", "label": "Premium Strains" },
+          { "value": "10K+", "label": "Happy Tokers" },
+          { "value": "100%", "label": "Lab Tested" }
+        ],
+        "animation": "fade-up"
+      }
+    },
+    {
+      "type": "Features",
+      "id": "features",
+      "config": {
+        "heading": "The Lekker Way",
+        "subtitle": "Six reasons the crew keeps coming back.",
+        "items": [
+          {
+            "icon": "Leaf",
+            "title": "Quality Bud Only",
+            "description": "Every strain hand-picked and lab-tested. We don't do mid."
+          },
+          {
+            "icon": "Users",
+            "title": "Built for the Sesh",
+            "description": "From braai to festival to chill house vibes — your session partner."
+          },
+          {
+            "icon": "Zap",
+            "title": "No Pretension",
+            "description": "Skip the corporate cannabis energy. We keep it real and lekker."
+          },
+          {
+            "icon": "Star",
+            "title": "Jade Approved",
+            "description": "If it doesn't pass Jade's vibe check, it doesn't make the menu."
+          },
+          {
+            "icon": "FlaskConical",
+            "title": "Lab Certified",
+            "description": "Full lab reports with every order. Potency, purity, no surprises."
+          },
+          {
+            "icon": "Truck",
+            "title": "Fast & Discreet",
+            "description": "Delivered to your door. No drama, no delays."
+          }
+        ],
+        "animation": "fade-up"
+      }
+    },
+    {
+      "type": "ProductShowcase",
+      "id": "stash",
+      "config": {
+        "heading": "The Stash",
+        "subtitle": "Find your flavour. Every strain tells a story.",
+        "categories": [
+          {
+            "title": "Flower",
+            "description": "Premium hand-trimmed buds for the real ones",
+            "href": "/products?category=flower"
+          },
+          {
+            "title": "Pre-Rolls",
+            "description": "Ready to light, ready to vibe",
+            "href": "/products?category=pre-rolls"
+          },
+          {
+            "title": "Edibles",
+            "description": "Taste the lekker life",
+            "href": "/products?category=edibles"
+          },
+          {
+            "title": "Concentrates",
+            "description": "For the connoisseurs who go deep",
+            "href": "/products?category=concentrates"
+          }
+        ],
+        "animation": "fade-up"
+      }
+    },
+    {
+      "type": "ImageShowcase",
+      "id": "jade-universe",
+      "config": {
+        "heading": "The Jade Universe",
+        "content": "Pop art. Bold vibes. A whole world built around the culture of the sesh. Jade isn't just a mascot — she's a movement. Welcome to her universe.",
+        "imageUrl": "assets/jade-full.jpg",
+        "overlayStyle": "gradient-center",
+        "ctaText": "Explore the Brand",
+        "ctaHref": "/about",
+        "animation": "fade-up"
+      }
+    },
+    {
+      "type": "Testimonials",
+      "id": "reviews",
+      "config": {
+        "heading": "What the People Say",
+        "subtitle": "Real reviews from real sessions.",
+        "items": [
+          {
+            "name": "Thabo M.",
+            "rating": 5,
+            "content": "Lekker is the only word for it. Best bud I've had in years. The vibe, the quality, the packaging — everything hits different.",
+            "role": "Regular Customer"
+          },
+          {
+            "name": "Zanele K.",
+            "rating": 5,
+            "content": "Jade knows what's up. Ordered for a house party and everyone was asking where I got it. LekkerWeed is now my go-to.",
+            "role": "Session Host"
+          },
+          {
+            "name": "Marcus D.",
+            "rating": 5,
+            "content": "No cap, the pre-rolls are fire. Clean burn, smooth draw, and the high is exactly right. These guys don't play.",
+            "role": "Connoisseur"
+          }
+        ],
+        "animation": "fade-up"
+      }
+    },
+    {
+      "type": "CTAWithImage",
+      "id": "cta",
+      "config": {
+        "heading": "Ready to Roll?",
+        "subtitle": "Roll one. Light up. Live lekker. Your sesh just got an upgrade.",
+        "ctaText": "Shop Now",
+        "ctaHref": "/products",
+        "imageUrl": "assets/brand-starburst.png",
+        "animation": "fade-up"
+      }
+    },
+    {
+      "type": "FAQ",
+      "id": "faq",
+      "config": {
+        "heading": "Got Questions?",
+        "subtitle": "We've got answers. No corporate waffle.",
+        "items": [
+          {
+            "question": "What makes LekkerWeed different?",
+            "answer": "We're not your typical dispensary. We're a lifestyle brand built around quality bud, bold art, and the culture of the sesh. Every strain is hand-picked, lab-tested, and Jade-approved."
+          },
+          {
+            "question": "How does ordering work?",
+            "answer": "Browse the stash, add to cart, checkout. We deliver discreetly to your door. No drama, no delays — just quality bud when you need it."
+          },
+          {
+            "question": "Is everything lab tested?",
+            "answer": "100%. Every batch is tested for potency, pesticides, heavy metals, and microbials. Full lab reports available with every order."
+          },
+          {
+            "question": "Who is Jade?",
+            "answer": "Jade is the spirit of LekkerWeed — the cool friend who always knows the best strains, throws the best sessions, and never takes life too seriously. She's been rolling since before it was cool."
+          },
+          {
+            "question": "Do you deliver nationwide?",
+            "answer": "We deliver across South Africa. Fast, discreet, temperature-controlled shipping straight to your door."
+          }
+        ],
+        "animation": "fade-up"
+      }
+    }
+  ],
+  "footer": "FooterBrand",
+  "settings": {
+    "wrapperClass": "template-lekkerweed-v2",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@300;400;500;600;700&display=swap",
+    "sectionPadding": "2.5rem/3.5rem/4.5rem"
+  }
+}

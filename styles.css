@@ -1,0 +1,448 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== LekkerWeed V2 — Neon Rebel ===== */
+/* Inspired by: 21st.dev Hero03 dot patterns, Features10 corner decorators,
+   dark testimonial cards with gradient text, and chat-bubble FAQ styling */
+
+:root {
+  --tenant-color-primary: 170 70% 42%;
+  --tenant-color-secondary: 330 80% 55%;
+  --tenant-color-accent: 48 95% 55%;
+  --tenant-color-background: 45 25% 96%;
+  --tenant-color-surface: 45 15% 92%;
+  --tenant-color-text: 270 20% 15%;
+  --tenant-color-heading: 275 30% 12%;
+  --tenant-color-border: 270 8% 85%;
+  --tenant-font-base: 'Space Grotesk', 'Inter', sans-serif;
+  --tenant-font-heading: 'Bangers', 'Impact', sans-serif;
+  --tenant-blur-sm: 8px;
+  --tenant-blur-md: 16px;
+  --tenant-blur-lg: 24px;
+}
+
+/* ===== Global Typography ===== */
+
+.template-lekkerweed-v2 h1,
+.template-lekkerweed-v2 h2,
+.template-lekkerweed-v2 h3,
+.template-lekkerweed-v2 h4 {
+  font-family: var(--tenant-font-heading);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* ===== Neon Gradient Text Utility ===== */
+/* Inspired by: 21st.dev testimonial gradient text (teal→pink→yellow) */
+
+.template-lekkerweed-v2 .neon-text,
+.template-lekkerweed-v2 #hero h2,
+.template-lekkerweed-v2 #hero .text-primary {
+  background: linear-gradient(135deg, hsl(170 70% 50%), hsl(330 80% 60%), hsl(48 95% 55%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ===== Hero — Dark Immersive with Comic Halftone ===== */
+/* Inspired by: Hero03 radial dot pattern + HeroWithBorders purple gradient */
+
+.template-lekkerweed-v2 #hero {
+  --tenant-color-background: 275 45% 10%;
+  --tenant-color-heading: 0 0% 100%;
+  --tenant-color-text: 0 0% 92%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Halftone dot pattern overlay — comic book feel */
+.template-lekkerweed-v2 #hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(0, 180, 140, 0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Ambient glow zones — teal top-left, pink bottom-right */
+/* Inspired by: HeroWithBorders blurred figure glow effects */
+.template-lekkerweed-v2 #hero::after {
+  content: '';
+  position: absolute;
+  top: -10%;
+  left: -5%;
+  width: 50%;
+  height: 60%;
+  background: radial-gradient(ellipse at center, rgba(0, 180, 140, 0.15) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+  filter: blur(60px);
+}
+
+/* ===== About — Light with teal accent line ===== */
+
+.template-lekkerweed-v2 #about {
+  --tenant-color-surface: 45 25% 96%;
+}
+
+/* About image — comic-style thick border */
+.template-lekkerweed-v2 #about img {
+  border: 3px solid hsl(275 30% 12%);
+  box-shadow: 6px 6px 0px hsl(170 70% 42% / 0.3);
+}
+
+/* Stat values — neon gradient text */
+.template-lekkerweed-v2 #about .text-primary,
+.template-lekkerweed-v2 #about [class*="text-3xl"],
+.template-lekkerweed-v2 #about [class*="text-4xl"] {
+  background: linear-gradient(135deg, hsl(170 70% 42%), hsl(330 80% 55%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ===== Features — Dark Purple with Halftone + Corner Decorators ===== */
+/* Inspired by: Features10 CardDecorator corner accents + Hero03 dot pattern */
+
+.template-lekkerweed-v2 #features {
+  --tenant-color-surface: 275 40% 12%;
+  --tenant-color-background: 275 40% 12%;
+  --tenant-color-heading: 0 0% 100%;
+  --tenant-color-text: 0 0% 88%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Halftone overlay on features — denser than hero */
+.template-lekkerweed-v2 #features::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, hsl(170 70% 42% / 0.06) 1px, transparent 1px);
+  background-size: 14px 14px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Pink glow in bottom-right corner */
+.template-lekkerweed-v2 #features::after {
+  content: '';
+  position: absolute;
+  bottom: -15%;
+  right: -10%;
+  width: 40%;
+  height: 50%;
+  background: radial-gradient(ellipse at center, rgba(220, 60, 140, 0.12) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+  filter: blur(80px);
+}
+
+/* Feature cards — light glass on dark bg with corner accents */
+/* Inspired by: Features10 corner decorator pattern */
+.template-lekkerweed-v2 #features .rounded-lg,
+.template-lekkerweed-v2 #features .rounded-xl {
+  --tenant-color-heading: 275 30% 12%;
+  --tenant-color-text: 270 20% 15%;
+  position: relative;
+  background: hsl(45 25% 96% / 0.95);
+  backdrop-filter: blur(var(--tenant-blur-sm));
+  border: 1px solid hsl(170 70% 42% / 0.15);
+  z-index: 1;
+}
+
+/* Comic panel corner accents on feature cards */
+.template-lekkerweed-v2 #features .rounded-lg::before,
+.template-lekkerweed-v2 #features .rounded-xl::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 12px;
+  height: 12px;
+  border-top: 3px solid hsl(170 70% 42%);
+  border-left: 3px solid hsl(170 70% 42%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.template-lekkerweed-v2 #features .rounded-lg::after,
+.template-lekkerweed-v2 #features .rounded-xl::after {
+  content: '';
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 12px;
+  height: 12px;
+  border-bottom: 3px solid hsl(330 80% 55%);
+  border-right: 3px solid hsl(330 80% 55%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Feature icon containers — neon teal bg */
+.template-lekkerweed-v2 #features [class*="rounded-lg"] [class*="bg-"] svg,
+.template-lekkerweed-v2 #features .rounded-xl [class*="bg-"] svg {
+  color: hsl(170 70% 42%);
+}
+
+/* ===== Product Showcase — Light ===== */
+
+.template-lekkerweed-v2 #stash {
+  --tenant-color-surface: 45 15% 92%;
+}
+
+/* Product cards — thick comic border + teal hover glow */
+.template-lekkerweed-v2 #stash .group {
+  border: 2px solid hsl(270 8% 85%);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.template-lekkerweed-v2 #stash .group:hover {
+  border-color: hsl(170 70% 42%);
+  transform: translateY(-4px) rotate(-0.5deg);
+  box-shadow:
+    0 8px 24px -4px rgba(0, 180, 140, 0.15),
+    0 0 0 1px rgba(0, 180, 140, 0.1);
+}
+
+/* ===== ImageShowcase — Dark Overlay ===== */
+
+.template-lekkerweed-v2 #jade-universe {
+  --tenant-color-heading: 0 0% 100%;
+  --tenant-color-text: 0 0% 92%;
+}
+
+/* Glass card inside ImageShowcase — neon border */
+.template-lekkerweed-v2 #jade-universe [class*="backdrop-blur"] {
+  border: 1px solid rgba(0, 180, 140, 0.25);
+  box-shadow: 0 0 30px rgba(0, 180, 140, 0.1), inset 0 0 30px rgba(0, 180, 140, 0.03);
+}
+
+/* ===== Testimonials — Dark Cards ===== */
+/* Inspired by: 21st.dev dark testimonial cards with gradient accent text */
+
+.template-lekkerweed-v2 #reviews {
+  --tenant-color-surface: 275 35% 14%;
+  --tenant-color-background: 275 40% 10%;
+  --tenant-color-heading: 0 0% 100%;
+  --tenant-color-text: 0 0% 85%;
+}
+
+/* Review cards — dark glass with neon border on hover */
+.template-lekkerweed-v2 #reviews .rounded-2xl,
+.template-lekkerweed-v2 #reviews .rounded-xl {
+  background: hsl(275 35% 16% / 0.8);
+  backdrop-filter: blur(var(--tenant-blur-sm));
+  border: 1px solid hsl(275 20% 25%);
+  transition: all 0.3s ease;
+}
+
+.template-lekkerweed-v2 #reviews .rounded-2xl:hover,
+.template-lekkerweed-v2 #reviews .rounded-xl:hover {
+  border-color: hsl(330 80% 55% / 0.4);
+  box-shadow:
+    0 4px 24px rgba(220, 60, 140, 0.1),
+    0 0 0 1px rgba(220, 60, 140, 0.05);
+  transform: translateY(-2px);
+}
+
+/* Reviewer role/title — neon gradient text */
+.template-lekkerweed-v2 #reviews [class*="text-sm"],
+.template-lekkerweed-v2 #reviews .text-muted-foreground {
+  background: linear-gradient(90deg, hsl(170 70% 55%), hsl(330 80% 60%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Star ratings — electric yellow */
+.template-lekkerweed-v2 #reviews svg {
+  color: hsl(48 95% 55%);
+}
+
+/* Halftone on reviews section */
+.template-lekkerweed-v2 #reviews {
+  position: relative;
+}
+
+.template-lekkerweed-v2 #reviews::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(220, 60, 140, 0.04) 1px, transparent 1px);
+  background-size: 18px 18px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* ===== CTA With Image — Dark gradient overlay ===== */
+
+.template-lekkerweed-v2 #cta {
+  --tenant-color-heading: 0 0% 100%;
+  --tenant-color-text: 0 0% 92%;
+}
+
+/* CTA heading — neon gradient */
+.template-lekkerweed-v2 #cta h2 {
+  background: linear-gradient(135deg, hsl(48 95% 55%), hsl(330 80% 60%), hsl(170 70% 50%));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ===== FAQ — Light with teal accents ===== */
+
+.template-lekkerweed-v2 #faq {
+  --tenant-color-surface: 45 15% 92%;
+}
+
+/* FAQ accordion — teal accent on expand + comic border */
+.template-lekkerweed-v2 #faq button[aria-expanded="true"] {
+  color: hsl(170 70% 42%);
+  border-left: 3px solid hsl(170 70% 42%);
+  padding-left: 12px;
+}
+
+/* FAQ items — subtle pink left border on hover */
+.template-lekkerweed-v2 #faq [class*="border-b"]:hover {
+  border-left: 2px solid hsl(330 80% 55% / 0.3);
+  padding-left: 8px;
+  transition: all 0.2s ease;
+}
+
+/* ===== Footer — Dark Purple ===== */
+
+.template-lekkerweed-v2 footer {
+  --tenant-color-surface: 275 40% 10%;
+  --tenant-color-background: 275 45% 8%;
+  --tenant-color-heading: 0 0% 100%;
+  --tenant-color-text: 0 0% 75%;
+  --tenant-color-border: 275 20% 20%;
+  position: relative;
+}
+
+/* Footer halftone — very subtle */
+.template-lekkerweed-v2 footer::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(0, 180, 140, 0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Footer link hover — teal underline */
+.template-lekkerweed-v2 footer a:hover {
+  color: hsl(170 70% 50%);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* ===== NavDark Overrides ===== */
+
+.template-lekkerweed-v2 nav {
+  --tenant-color-heading: 0 0% 100%;
+  --tenant-color-text: 0 0% 90%;
+}
+
+/* Nav CTA buttons — neon glow */
+.template-lekkerweed-v2 nav a[class*="bg-"] {
+  box-shadow: 0 0 12px rgba(0, 180, 140, 0.3);
+}
+
+/* ===== Custom Animations ===== */
+
+@keyframes neon-pulse {
+  0%, 100% { box-shadow: 0 0 8px rgba(0, 180, 140, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(0, 180, 140, 0.5), 0 0 40px rgba(0, 180, 140, 0.2); }
+}
+
+@keyframes comic-pop {
+  0% { transform: scale(0.8) rotate(-2deg); opacity: 0; }
+  60% { transform: scale(1.05) rotate(1deg); }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+@keyframes glow-shift {
+  0%, 100% { filter: blur(60px) hue-rotate(0deg); }
+  50% { filter: blur(80px) hue-rotate(15deg); }
+}
+
+/* Primary CTA buttons — neon glow pulse */
+.template-lekkerweed-v2 a[href="/products"][class*="bg-"],
+.template-lekkerweed-v2 .btn-primary {
+  animation: neon-pulse 3s ease-in-out infinite;
+}
+
+/* ===== Hover Animations — Energetic (slight comic tilt) ===== */
+
+.template-lekkerweed-v2 .hover-lift:hover {
+  transform: translateY(-4px) scale(1.01) rotate(-0.5deg);
+}
+
+/* ===== Custom Shadows ===== */
+
+.template-lekkerweed-v2 {
+  --shadow-card: 0 0 0 1px rgba(0, 0, 0, 0.04), 0 4px 16px rgba(45, 20, 80, 0.06);
+  --shadow-elegant: 0 8px 24px -4px rgba(45, 20, 80, 0.08);
+  --shadow-neon: 0 0 20px rgba(0, 180, 140, 0.15), 0 0 40px rgba(0, 180, 140, 0.05);
+  --shadow-neon-pink: 0 0 20px rgba(220, 60, 140, 0.15), 0 0 40px rgba(220, 60, 140, 0.05);
+}
+
+/* ===== Scrollbar Styling ===== */
+
+.template-lekkerweed-v2 ::-webkit-scrollbar {
+  width: 8px;
+}
+
+.template-lekkerweed-v2 ::-webkit-scrollbar-track {
+  background: hsl(275 40% 12%);
+}
+
+.template-lekkerweed-v2 ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, hsl(170 70% 42%), hsl(330 80% 55%));
+  border-radius: 4px;
+}
+
+.template-lekkerweed-v2 ::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, hsl(170 70% 50%), hsl(330 80% 60%));
+}
+
+/* ===== Selection Color ===== */
+
+.template-lekkerweed-v2 ::selection {
+  background: hsl(170 70% 42% / 0.3);
+  color: hsl(275 30% 12%);
+}
+
+/* ===== Responsive Adjustments ===== */
+
+@media (max-width: 768px) {
+  .template-lekkerweed-v2 h1 {
+    font-size: 2.5rem;
+  }
+
+  .template-lekkerweed-v2 h2 {
+    font-size: 1.75rem;
+  }
+
+  /* Reduce halftone density on mobile */
+  .template-lekkerweed-v2 #hero::before,
+  .template-lekkerweed-v2 #features::before,
+  .template-lekkerweed-v2 #reviews::before {
+    background-size: 24px 24px;
+  }
+
+  /* Disable ambient glow on mobile (perf) */
+  .template-lekkerweed-v2 #hero::after,
+  .template-lekkerweed-v2 #features::after {
+    display: none;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lekkerweed-v2",
+  "slug": "lekkerweed-v2",
+  "name": "LekkerWeed V2 — Neon Rebel",
+  "description": "Dark-first pop-art template with glassmorphic nav, neon teal/pink accents, and comic-book energy for street-culture cannabis brands",
+  "category": "street",
+  "tags": ["pop-art", "dark-mode", "street-culture", "neon", "bold", "south-african", "comic-book", "mascot"],
+  "features": ["Dark glassmorphic navigation", "Pop-art comic book aesthetic", "Neon teal-to-pink gradient system", "6-card feature grid with bold icons", "Full-bleed image showcase with glass overlay"],
+  "author": "BudStacks Platform",
+  "version": "1.0.0"
+}
